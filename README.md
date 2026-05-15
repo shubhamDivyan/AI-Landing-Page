@@ -1,6 +1,18 @@
 # Nexlify — AI SaaS Landing Page
 
-A modern and responsive AI SaaS Landing Page built using pure HTML, CSS, and a little JavaScript for the mobile navigation menu.
+A modern and responsive AI SaaS Landing Page built using HTML, CSS, and JavaScript.
+
+---
+
+# 🌐 Live Demo
+
+🔗 Live Preview: https://landingaipage.netlify.app/
+
+---
+
+# 📦 GitHub Repository
+
+🔗 GitHub Repo: https://github.com/yourusername/nexlify-ai-saas
 
 ---
 
@@ -16,10 +28,10 @@ A modern and responsive AI SaaS Landing Page built using pure HTML, CSS, and a l
 - Testimonials Section
 - FAQ Section
 - CTA Section
-- Footer Section
-- Smooth Scrolling Navigation
-- Mobile Responsive Design
-- Glassmorphism UI Design
+- Responsive Footer
+- Smooth Scroll Navigation
+- Mobile Sidebar Menu
+- Glassmorphism Design
 - Hover Animations
 
 ---
@@ -36,21 +48,22 @@ A modern and responsive AI SaaS Landing Page built using pure HTML, CSS, and a l
 
 This project is fully responsive for:
 
-- Desktop
-- Tablet
-- Mobile Devices
+- Desktop Devices
+- Tablets
+- Mobile Phones
 
 ---
 
 # 🎨 Design Features
 
 - Modern SaaS UI
+- Dark Theme
 - Glassmorphism Effects
-- Flexbox Layout
 - CSS Grid Layout
+- Flexbox Layout
 - Smooth Hover Effects
-- Clean Typography
-- Professional Spacing System
+- Professional Typography
+- Responsive Spacing System
 
 ---
 
@@ -69,52 +82,52 @@ project-folder/
 
 # ⚡ How To Run
 
-1. Download or clone the project
+1. Download or clone the repository
 
 ```bash
-git clone your-repository-link
+git clone https://github.com/yourusername/nexlify-ai-saas.git
 ```
 
-2. Open project folder
+2. Open the project folder
 
-3. Run `index.html` in browser
+3. Run `index.html` in your browser
 
 ---
 
-# 📌 Sections Included
+# 📌 Website Sections
 
 ## 1. Navbar
-Responsive navigation with mobile sidebar menu.
+Responsive navigation bar with mobile hamburger menu.
 
 ## 2. Hero Section
-Modern AI SaaS hero section with CTA button and glassmorphism dashboard preview.
+Modern AI SaaS hero section with CTA button and dashboard preview.
 
 ## 3. Trusted Companies
-Displays trusted company names.
+Displays company logos and brand names.
 
 ## 4. Features Section
-Feature cards explaining platform capabilities.
+Feature cards showcasing platform tools and services.
 
 ## 5. Dashboard Preview
-Interactive dashboard-style UI section.
+Interactive glassmorphism dashboard layout.
 
 ## 6. Why Choose Us
-Business benefits and automation features.
+Highlights business benefits and productivity features.
 
-## 7. Pricing Plans
-Starter, Professional, and Enterprise plans.
+## 7. Pricing Section
+Starter, Professional, and Enterprise pricing plans.
 
 ## 8. Testimonials
 Customer reviews and feedback cards.
 
-## 9. FAQ
-Frequently asked questions section.
+## 9. FAQ Section
+Frequently asked questions layout.
 
 ## 10. CTA Section
-Call-to-action section for conversions.
+Strong call-to-action section for user conversion.
 
 ## 11. Footer
-Multi-column responsive footer.
+Responsive multi-column footer design.
 
 ---
 
@@ -127,21 +140,21 @@ Multi-column responsive footer.
 - Pseudo Elements
 - Positioning
 - Glassmorphism
-- Hover Effects
-- Responsive Layouts
+- Hover Animations
+- Responsive Design
 
 ---
 
-# 🧠 JavaScript Used For
+# 🧠 JavaScript Functionality
 
-- Mobile Hamburger Menu
-- Sidebar Toggle Functionality
+- Mobile Navbar Toggle
+- Sidebar Open/Close Menu
 
 ---
 
 # 📸 Preview
 
-Modern dark-themed AI SaaS landing page with responsive layouts and glassmorphism effects.
+A premium dark-themed AI SaaS landing page with responsive layouts, smooth animations, and glassmorphism UI.
 
 ---
 
