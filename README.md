@@ -12,7 +12,7 @@ A modern and responsive AI SaaS Landing Page built using HTML, CSS, and JavaScri
 
 # 📦 GitHub Repository
 
-🔗 GitHub Repo: https://github.com/yourusername/nexlify-ai-saas
+🔗 GitHub Repo: https://github.com/shubhamDivyan/AI-Landing-Page
 
 ---
 
